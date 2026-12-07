@@ -2,7 +2,7 @@
   "name": "gsheets",
   "package": "gsheets",
   "version": "1.0.0",
-  "title": "مكتبة gsheets — مكتبة gsheets للغة APL للغة APL",
+  "title": "مكتبة gsheets للغة APL",
   "description": "مكتبة gsheets للغة APL. كلمات عربية للغة APL تلف حزمة gsheets.",
   "entry": "gsheets_funcs.py",
   "license": "PSF-2.0",
